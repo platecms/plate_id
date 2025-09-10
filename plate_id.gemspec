@@ -2,10 +2,10 @@
 
 Gem::Specification.new do |spec|
   spec.name          = "plate_id"
-  spec.version       = "0.1.4"
+  spec.version       = "0.1.5"
   spec.authors       = ["Kobus Post", "David Kortleven", "Elena Freudenberg"]
   spec.email         = ["kobus@getplate.com"]
-  spec.homepage      = "https://www.getplate.com"
+  spec.homepage      = "https://www.platecms.com"
 
   spec.summary       = "Refer to any Plate object or class by using the URI syntax: plateid://Group/Class/id"
   spec.description   = "Identify any Plate record or class with URIs. Somewhat based on Rails's GlobalID gem."

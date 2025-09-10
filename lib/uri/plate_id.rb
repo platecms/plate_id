@@ -31,6 +31,7 @@ module URI
       "Ngn::Content::ContentObject" => { host: "Content", base_class: "ContentObject" },
       "Ngn::Content::SiteTranslation" => { host: "Content", base_class: "SiteTranslation" },
       "Ngn::Content::AuthenticationObject" => { host: "Content", base_class: "AuthenticationObject" },
+      "Ngn::Content::ContentReference" => { host: "Content", base_class: "ContentReference" },
 
       "Ngn::ContentModel::ContentField" => { host: "ContentModel", base_class: "ContentField" },
       "Ngn::ContentModel::ContentFieldTab" => { host: "ContentModel", base_class: "ContentFieldGroup" },

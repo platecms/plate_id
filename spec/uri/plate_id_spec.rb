@@ -71,6 +71,7 @@ RSpec.describe URI::PlateID do
       "Ngn::Content::ContentObject" => "Content/ContentObject",
       "Ngn::Content::SiteTranslation" => "Content/SiteTranslation",
       "Ngn::Content::AuthenticationObject" => "Content/AuthenticationObject",
+      "Ngn::Content::ContentReference" => "Content/ContentReference",
 
       "Ngn::ContentModel::ContentField" => "ContentModel/ContentField",
       "Ngn::ContentModel::ContentFieldTab" => "ContentModel/ContentFieldGroup",
